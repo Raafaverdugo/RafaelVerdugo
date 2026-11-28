@@ -10,6 +10,8 @@ import ProjectPage from './pages/ProjectPage.jsx'
 import BlogIndex from './pages/BlogIndex.jsx'
 import BlogPost from './pages/BlogPost.jsx'
 import LegalPage from './pages/LegalPage.jsx'
+import OfferPage from './pages/OfferPage.jsx'
+import { offer } from './content/offer.js'
 import { services, extraServices } from './content/services.js'
 import { projects } from './content/projects.js'
 import { posts } from './content/posts.js'
@@ -234,6 +236,37 @@ export const routes = [
         ],
       }),
   })),
+
+  {
+    path: offer.path,
+    file: fileFor(offer.path),
+    element: <OfferPage />,
+    lastmod: offer.lastmod,
+    head: () =>
+      buildHead({
+        ...offer.seo,
+        path: offer.path,
+        schema: [
+          {
+            '@type': 'Offer',
+            name: offer.title,
+            description: offer.summary,
+            url: `${SITE}${offer.path}`,
+            price: '0',
+            priceCurrency: 'EUR',
+            validFrom: offer.validFrom,
+            validThrough: offer.validThrough,
+            areaServed: { '@type': 'City', name: 'Sevilla' },
+            itemOffered: { '@type': 'Service', name: 'Revisión de web y ficha de Google', serviceType: 'Consultoría SEO local' },
+            offeredBy: { '@type': 'ProfessionalService', '@id': BUSINESS_ID, name: 'Rafael Verdugo · Diseño y desarrollo web', url: `${SITE}/` },
+          },
+          breadcrumbSchema([
+            { name: 'Inicio', path: '/' },
+            { name: offer.breadcrumb, path: offer.path },
+          ]),
+        ],
+      }),
+  },
 
   {
     path: '/contacto/',

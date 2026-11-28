@@ -381,6 +381,11 @@ function App() {
           <p className="section-more">
             <a href="/servicios/">{t.services.verTodos} →</a>
           </p>
+          {lang === 'es' ? (
+            <p className="section-more">
+              <a href="/revision-gratis-web-sevilla/">¿No sabes por dónde empezar? Revisión gratuita de tu web y tu ficha de Google →</a>
+            </p>
+          ) : null}
         </section>
 
         {/* ── Portfolio ── */}

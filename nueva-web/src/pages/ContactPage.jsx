@@ -13,6 +13,10 @@ export default function ContactPage() {
           Escríbeme por el formulario o directamente a rafa@rafaelverdugo.com. Te respondo con una propuesta clara: qué
           haría, en cuánto tiempo y cuánto costaría, sin compromiso.
         </p>
+        <p className="content-lead">
+          ¿Ya tienes web o ficha de Google? Pide la <a href="/revision-gratis-web-sevilla/">revisión gratuita</a> y te digo
+          las 3 cosas que más te están frenando.
+        </p>
       </header>
 
       <section className="contact-page-form">
