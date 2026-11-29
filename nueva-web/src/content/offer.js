@@ -10,11 +10,11 @@ export const offer = {
   eyebrow: 'Oferta para negocios de Sevilla',
   title: 'Revisión gratuita de tu web y tu ficha de Google',
   summary:
-    'Para negocios de Sevilla. Te digo en 15 minutos, por videollamada o por escrito, las 3 cosas que más te están frenando en Google. Sin compromiso.',
+    'Te digo en 15 minutos, por videollamada o por escrito, las 3 cosas que más te están frenando en Google. Sin compromiso.',
   seo: {
     title: 'Revisión gratuita de tu web y tu ficha de Google en Sevilla',
     description:
-      'Oferta para negocios de Sevilla: reviso gratis tu web y tu ficha de Google y te digo en 15 minutos las 3 cosas que más te frenan. Hasta el 31 de enero.',
+      'Oferta para negocios de Sevilla y del resto de España: reviso gratis tu web y tu ficha de Google y te digo en 15 minutos las 3 cosas que más te frenan. Hasta el 31 de enero.',
   },
   whatsappUrl:
     'https://wa.me/34621000706?text=Hola%20Rafael%2C%20quiero%20la%20revisi%C3%B3n%20gratuita%20de%20mi%20web%20y%20mi%20ficha%20de%20Google',
@@ -42,7 +42,7 @@ export const offer = {
     { h2: 'Condiciones' },
     {
       ul: [
-        'Para negocios y profesionales de Sevilla y provincia.',
+        'Pensada para negocios de Sevilla, pero también la hago a negocios del resto de España.',
         'Una revisión por negocio.',
         'Válida hasta el 31 de enero de 2027.',
       ],
