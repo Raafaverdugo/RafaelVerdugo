@@ -82,7 +82,7 @@ export const services = [
       },
     ],
     relatedProjects: ['romina-zambrano', 'the-shelter', 'licencia-de-armas-facil', 'ies-margarita-salas'],
-    relatedPosts: ['disenador-web-freelance-o-agencia-en-sevilla', 'pagina-web-para-restaurantes-en-sevilla', 'cuanto-cuesta-una-pagina-web-en-sevilla', 'que-preguntar-antes-de-contratar-un-disenador-web'],
+    relatedPosts: ['rediseno-web-sin-perder-posiciones', 'pagina-web-academia-baile-yoga-sevilla', 'disenador-web-freelance-o-agencia-en-sevilla', 'pagina-web-para-restaurantes-en-sevilla', 'cuanto-cuesta-una-pagina-web-en-sevilla', 'que-preguntar-antes-de-contratar-un-disenador-web'],
   },
   {
     slug: 'tiendas-online-sevilla',

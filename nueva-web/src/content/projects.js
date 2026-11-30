@@ -49,7 +49,7 @@ export const projects = [
         note: '«Rafael hizo un excelente trabajo remodelando mi antiguo sitio web. Desde el principio entendió exactamente lo que necesitaba y estuvo presente y disponible en cada detalle del proceso, siempre con mucha paciencia y compromiso. Lo recomiendo muchísimo, especialmente por su gran capacidad para comprender la necesidad del cliente y transformarla en un resultado estético y profesional. Muchísimas gracias Rafael» Romina Zambrano (reseña en Google).',
       },
       {
-        p: '¿Tu web también necesita una renovación? Mira el servicio de [páginas web en Sevilla](/paginas-web-empresas-sevilla/) o pide una [revisión gratuita](/revision-gratis-web-sevilla/).',
+        p: '¿Tu web también necesita una renovación? Lee [cómo hacer un rediseño web sin perder posiciones](/blog/rediseno-web-sin-perder-posiciones/) o, si das clases, [qué debe tener la web de una academia](/blog/pagina-web-academia-baile-yoga-sevilla/). También puedes mirar el servicio de [páginas web en Sevilla](/paginas-web-empresas-sevilla/) o pide una [revisión gratuita](/revision-gratis-web-sevilla/).',
       },
     ],
   },

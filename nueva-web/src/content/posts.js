@@ -3,6 +3,179 @@
 
 export const posts = [
   {
+    slug: 'rediseno-web-sin-perder-posiciones',
+    path: '/blog/rediseno-web-sin-perder-posiciones/',
+    title: 'Rediseño web: cuándo renovar tu página y cómo no perder posiciones en Google',
+    seo: {
+      title: 'Rediseño web: cuándo hacerlo sin perder posiciones',
+      description: 'Señales de que tu web necesita un rediseño y qué revisar antes, durante y después del cambio para proteger tus posiciones en Google.',
+    },
+    excerpt:
+      'Cómo saber si tu web necesita un rediseño o solo unos retoques, y la lista de comprobaciones para cambiarla cuidando lo que ya has ganado en Google.',
+    datePublished: '2026-11-30',
+    readingMinutes: 6,
+    blocks: [
+      {
+        p: 'Renovar una web no es solo cambiarle el aspecto. Si tu página ya recibe visitas desde Google, un rediseño hecho sin cuidado puede borrar contenidos o direcciones que estaban funcionando. Te cuento cuándo merece la pena, cuándo bastan unos retoques y qué revisar para hacer el cambio con el menor riesgo posible.',
+      },
+      { h2: 'Señales de que tu web necesita un rediseño' },
+      {
+        ul: [
+          '**Se ve o se usa mal en el móvil**: hay que ampliar para leer, los botones están muy juntos o el menú no funciona bien.',
+          '**Ya no explica lo que haces**: has cambiado de servicios, de público o de forma de trabajar, y la web se ha quedado atrás.',
+          '**Cuesta contactar contigo**: el teléfono, el WhatsApp o el formulario no están a mano.',
+          '**No puedes actualizarla** sin romper algo, o dependes de herramientas que ya no tienen soporte.',
+          '**Es lenta** y las mejoras sencillas, como reducir las imágenes, no lo arreglan.',
+        ],
+      },
+      { h2: 'Cuándo no hace falta empezar de cero' },
+      {
+        p: 'Si el diseño funciona y el problema son unos textos antiguos, unas fotos pesadas o un formulario que falla, suele ser mejor **arreglar eso y mantener lo demás**. Que una web no aparezca en Google tampoco significa que haya que rehacerla: a veces es un problema de indexación, como explico en [por qué mi web no aparece en Google](/blog/por-que-mi-web-no-aparece-en-google/).',
+      },
+      { h2: 'Antes del rediseño: guarda lo que ya funciona' },
+      {
+        ol: [
+          '**Haz una copia de seguridad completa** de los archivos y, si la hay, de la base de datos. Comprueba que puedes restaurarla.',
+          '**Apunta todas las direcciones actuales**, incluidas las páginas antiguas que no salen en el menú. El sitemap y Search Console te ayudan a encontrarlas.',
+          '**Mira en Search Console** qué páginas reciben clics e impresiones y con qué búsquedas. Exporta esos datos para poder comparar después.',
+          '**Guarda los títulos, descripciones y textos** de esas páginas. Que un texto sea antiguo no significa que sobre.',
+          '**Revisa qué páginas reciben enlaces** desde otras webs en el informe de enlaces de Search Console, para no perderlas de vista.',
+        ],
+      },
+      {
+        cta: {
+          title: '¿No sabes si tu web necesita un rediseño?',
+          text: 'Cuéntame qué te falla y te digo si conviene renovarla o basta con unos cambios.',
+        },
+      },
+      { h2: 'Durante el rediseño: conserva las direcciones' },
+      {
+        p: 'Lo más seguro es **mantener las mismas direcciones** siempre que sigan teniendo sentido. Si una página se llamaba /servicios/ y va a tratar de lo mismo, no hay motivo para cambiarle la dirección solo porque cambie el diseño.',
+      },
+      {
+        p: 'Cuando tengas que cambiar una, crea una **redirección permanente (301)** desde la dirección antigua a la página nueva que mejor la sustituya. No mandes todas las páginas antiguas a la portada: quien busca un servicio concreto espera llegar a ese servicio. Si una página desaparece y nada la sustituye, es normal que devuelva un error 404.',
+      },
+      {
+        ul: [
+          '**Conserva el contenido útil**: puedes ordenarlo mejor y actualizarlo, pero no borres información que responde a lo que busca tu cliente.',
+          '**Trabaja en una versión de pruebas** protegida con contraseña, para no enseñar una web a medias a tus clientes ni a Google.',
+          '**Actualiza los enlaces internos** para que vayan directos a las direcciones nuevas, sin pasar por redirecciones.',
+        ],
+      },
+      { h2: 'El día de la publicación' },
+      {
+        ol: [
+          'Comprueba que las páginas públicas **no tienen «noindex»** ni están bloqueadas en robots.txt. En WordPress, revisa en los ajustes de lectura que no esté marcada la opción de pedir a los buscadores que no indexen el sitio.',
+          'Abre las **direcciones antiguas** y confirma que cada una carga o redirige a donde toca.',
+          'Prueba **formularios, teléfono y WhatsApp** desde un móvil de verdad.',
+          'Revisa que las **URL canónicas** apunten a la web definitiva y no a la versión de pruebas.',
+          'Envía el **sitemap actualizado** en Search Console e inspecciona las páginas más importantes.',
+          'Comprueba que la **analítica** sigue funcionando y respeta el consentimiento de cookies.',
+        ],
+      },
+      { h2: 'Después: compara con los datos de antes' },
+      {
+        p: 'Durante las semanas siguientes, revisa en Search Console los errores 404, la indexación y las páginas que más visitas recibían. Es normal que las posiciones se muevan mientras Google vuelve a rastrear la web. Si una página importante cae y no se recupera, compara su contenido, su dirección y sus enlaces con los que tenía antes.',
+      },
+      {
+        note: 'Nadie puede garantizarte que un rediseño no mueva ninguna posición. Lo que sí se puede hacer es evitar los errores que provocan caídas innecesarias.',
+      },
+      { h2: 'Un ejemplo real de rediseño: Romina Zambrano' },
+      {
+        p: 'Romina Zambrano, bailarina y profesora en Sevilla, ya tenía una web y la remodelamos en WordPress y Elementor. Hoy sus clases, sus encuentros y su creación escénica tienen cada uno su propia página, y el botón de WhatsApp está en la cabecera. Puedes ver el resultado y su opinión en el [caso de Romina Zambrano](/proyectos/romina-zambrano/).',
+      },
+      { h2: '¿Cuánto cuesta un rediseño web?' },
+      {
+        p: 'Depende de cuántas páginas haya, de qué contenido se pueda aprovechar y de si hay que cambiar direcciones o funciones. Como referencia, mis [webs para empresas](/paginas-web-empresas-sevilla/) parten de **249 €**; para un rediseño, primero veo tu web y después te paso un presupuesto cerrado. Si solo quieres saber por dónde empezar, pide la [revisión gratuita de tu web y tu ficha de Google](/revision-gratis-web-sevilla/).',
+      },
+      { h2: 'Fuentes oficiales' },
+      {
+        ul: [
+          '[Google Search Central: cambiar de sitio con cambios de URL](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes?hl=es)',
+          '[Google Search Central: redirecciones y la Búsqueda de Google](https://developers.google.com/search/docs/crawling-indexing/301-redirects?hl=es)',
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'pagina-web-academia-baile-yoga-sevilla',
+    path: '/blog/pagina-web-academia-baile-yoga-sevilla/',
+    title: 'Página web para academias de baile y centros de yoga en Sevilla: qué debe tener',
+    seo: {
+      title: 'Web para academias de baile y yoga en Sevilla',
+      description: 'Qué debe tener la web de una academia de baile o un centro de yoga en Sevilla: clases, horarios, WhatsApp, fotos y Google Maps, con un ejemplo real.',
+    },
+    excerpt:
+      'Qué necesita ver un futuro alumno antes de escribirte y cómo organizar las clases, los horarios y el contacto, con un ejemplo real de Sevilla.',
+    datePublished: '2026-11-30',
+    readingMinutes: 5,
+    blocks: [
+      {
+        p: 'Quien busca clases de flamenco, danza o yoga suele tener dudas muy concretas: si hay grupo para su nivel, qué días son las clases, dónde se dan y cómo apuntarse. Las redes sociales enseñan muy bien el ambiente, pero esa información se pierde entre publicaciones. Tu web debe tenerla **ordenada y siempre al día**. Esto es lo que no puede faltar.',
+      },
+      { h2: '1. Cada clase, bien explicada' },
+      {
+        p: 'No basta con una lista de nombres. Alguien que empieza puede no saber en qué se diferencia una clase de otra. Para cada una, explica:',
+      },
+      {
+        ul: [
+          '**Para quién es**: edad, nivel y si hace falta experiencia.',
+          '**Qué se hace en la clase**, con palabras sencillas.',
+          '**Si es presencial u online**, en grupo o individual.',
+          '**Qué hay que llevar** el primer día: ropa, calzado o esterilla.',
+        ],
+      },
+      {
+        p: 'Si das disciplinas muy distintas y tienes suficiente información útil de cada una, dales **su propia página**. Así, quien busca flamenco no tiene que leer antes todo lo de yoga, y Google entiende mejor de qué trata cada página. Si solo tienes un par de líneas por clase, es mejor una única página bien ordenada.',
+      },
+      { h2: '2. Horarios fáciles de leer y de actualizar' },
+      {
+        p: 'Pon los horarios como **texto o en una tabla que se lea bien en el móvil**, no solo en una imagen o un PDF. Indica desde cuándo son válidos y cambia los del curso anterior en cuanto dejen de servir. Revísalos también en verano, Navidad, Semana Santa y Feria. Si el horario cambia a menudo, pide que puedas actualizarlo tú sin tocar código.',
+      },
+      { h2: '3. Precios y clase de prueba, si la ofreces' },
+      {
+        p: 'Si puedes, publica los precios o un «desde», y explica qué incluyen: clases por semana, bonos o matrícula. Si ofreces **clase de prueba**, di si es gratis, cuánto cuesta y cómo se reserva. Si el precio depende de cada caso, explica de qué depende y cómo consultarlo.',
+      },
+      { h2: '4. Apuntarse por WhatsApp o con un formulario corto' },
+      {
+        p: 'Pon un botón visible para **preguntar por las plazas**. WhatsApp funciona bien para dudas rápidas, y el mensaje puede llevar ya escrito el nombre de la clase. Si prefieres un formulario, pide solo lo necesario para responder. Si llevas muchas plazas, pagos o reservas, valora un sistema de reservas; si tienes pocos grupos, quizá no lo necesites.',
+      },
+      {
+        cta: {
+          title: '¿Tienes una academia o das clases en Sevilla?',
+          text: 'Te ayudo a ordenar tus clases en una web clara, con contacto directo y preparada para Google.',
+        },
+      },
+      { h2: '5. Quién da las clases y fotos reales' },
+      {
+        p: 'Mucha gente elige por el profesor. Presenta a cada persona con su **formación y su experiencia reales** y cuenta cómo son sus clases. Acompáñalo con fotos de la sala, de los profesores y del ambiente. Pide permiso a las personas que salgan y, si hay menores, la autorización de sus padres o tutores antes de publicar ninguna imagen. Reduce el peso de las fotos y los vídeos para que la web cargue rápido.',
+      },
+      { h2: '6. Dónde estás, también en Google Maps' },
+      {
+        p: 'Si tienes un local, indica la dirección, el barrio y cómo llegar. Usa el mismo nombre, dirección y teléfono que en tu **ficha de Google**, y enlaza la ficha con tu web. Si das clases en salas de otros, aclara dónde es cada una, pero **no registres esas salas como si fueran tu local** sin comprobar antes las normas de Google. Tienes los pasos en [cómo aparecer en Google Maps](/blog/como-aparecer-en-google-maps/).',
+      },
+      { h2: '7. Talleres y eventos, separados de las clases' },
+      {
+        p: 'Los talleres, retiros y espectáculos no tienen el mismo público ni las mismas fechas que las clases semanales. Dales su propio espacio, con **fecha, lugar, precio y forma de apuntarse**. Cuando terminen, quita el botón de reserva o deja claro que ya se han celebrado.',
+      },
+      { h2: 'Un ejemplo real en Sevilla: la web de Romina Zambrano' },
+      {
+        p: 'Romina Zambrano es bailarina y da clases de danza creativa, yoga y flamenco en Sevilla y online. En su web, que rediseñé en WordPress y Elementor, las propuestas se organizan con tres palabras: **Respira, Juega y Baila**. La página de clases indica qué es presencial y qué es online, y los encuentros de Mujer AlBaile tienen su propia página. El botón de WhatsApp está en la cabecera. Lo tienes todo, con su opinión, en el [caso de Romina Zambrano](/proyectos/romina-zambrano/).',
+      },
+      { h2: '¿Cuánto cuesta la web de una academia?' },
+      {
+        p: 'Mis [webs para empresas en Sevilla](/paginas-web-empresas-sevilla/) parten de **249 €**. El precio final depende de las páginas y de si necesitas reservas, pagos o un área para alumnos. Tienes más detalles en [cuánto cuesta una página web en Sevilla](/blog/cuanto-cuesta-una-pagina-web-en-sevilla/). Y si ya tienes web, antes de rehacerla lee [cómo hacer un rediseño sin perder posiciones](/blog/rediseno-web-sin-perder-posiciones/).',
+      },
+      { h2: 'Fuentes oficiales' },
+      {
+        ul: [
+          '[Google: consejos para mejorar el posicionamiento local](https://support.google.com/business/answer/7091?hl=es)',
+          '[Google: directrices para mostrar tu empresa en Google](https://support.google.com/business/answer/3038177?hl=es)',
+        ],
+      },
+    ],
+  },
+  {
     slug: 'que-hace-un-consultor-seo',
     path: '/blog/que-hace-un-consultor-seo/',
     title: '¿Qué hace un consultor SEO? Cuándo contratarlo y cuánto cuesta',
