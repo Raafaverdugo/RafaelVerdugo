@@ -4,7 +4,7 @@
 export const services = [
   {
     slug: 'paginas-web-empresas-sevilla',
-    lastmod: '2026-11-23',
+    lastmod: '2026-11-30',
     priceFrom: 249,
     price: 'Web corporativa desde 249 €',
     maintenanceFrom: 49,
@@ -81,7 +81,7 @@ export const services = [
         a: 'La entrego con todo lo técnico listo para que Google la indexe y la entienda, y la doy de alta en Search Console. Aparecer en las primeras posiciones depende también de la competencia y del contenido; si quieres trabajarlo a fondo, tengo un servicio específico de [SEO técnico](/seo-sevilla/).',
       },
     ],
-    relatedProjects: ['the-shelter', 'licencia-de-armas-facil', 'ies-margarita-salas'],
+    relatedProjects: ['romina-zambrano', 'the-shelter', 'licencia-de-armas-facil', 'ies-margarita-salas'],
     relatedPosts: ['disenador-web-freelance-o-agencia-en-sevilla', 'pagina-web-para-restaurantes-en-sevilla', 'cuanto-cuesta-una-pagina-web-en-sevilla', 'que-preguntar-antes-de-contratar-un-disenador-web'],
   },
   {
@@ -316,6 +316,10 @@ export const services = [
         ],
       },
       { h2: 'Presupuesto de posicionamiento web en Sevilla: auditoría y plan mensual' },
+      // Mismo texto que la publicación de la ficha de Google del 30 nov 2026
+      {
+        p: '¿Cuánto cuesta mejorar el posicionamiento de tu web en Sevilla? Mi auditoría SEO parte de 99 €: reviso tu web, tu Search Console y tu ficha de Google, y te explico qué arreglar primero en una videollamada de 30 minutos. Si prefieres que me encargue yo, el plan mensual parte de 149 €.',
+      },
       {
         ul: [
           '**Auditoría SEO básica: desde 99 €.** Reviso tu web en Search Console (indexación, errores y búsquedas por las que ya apareces), los títulos y descripciones, la velocidad en móvil, los datos estructurados y tu ficha de Google Business. Te entrego un informe corto con las mejoras ordenadas por impacto y te lo explico en una videollamada de 30 minutos.',

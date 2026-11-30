@@ -24,7 +24,7 @@ const published = (items) => items.filter((item) => !item.pending)
 
 export const routes = [
   // La portada usa el <head> de index.html tal cual
-  { path: '/', file: 'index.html', element: <App />, lastmod: '2026-10-05' },
+  { path: '/', file: 'index.html', element: <App />, lastmod: '2026-11-30' },
   {
     path: '/AppointDate/',
     // /AppointDate/ es una carpeta del SaaS en el hosting: su .htaccess sirve este archivo
@@ -133,7 +133,7 @@ export const routes = [
     path: '/proyectos/',
     file: fileFor('/proyectos/'),
     element: <ProjectsIndex />,
-    lastmod: '2026-11-16',
+    lastmod: '2026-11-30',
     head: () =>
       buildHead({
         title: 'Proyectos de diseño y desarrollo web | Rafael Verdugo',

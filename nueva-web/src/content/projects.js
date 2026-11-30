@@ -3,6 +3,57 @@
 
 export const projects = [
   {
+    slug: 'romina-zambrano',
+    lastmod: '2026-11-30',
+    path: '/proyectos/romina-zambrano/',
+    name: 'Romina Zambrano',
+    url: 'https://rominazambrano.com/',
+    image: '/images/Cap_romina-1600.webp',
+    imageAlt: 'Página de inicio de la web de Romina Zambrano, clases de danza creativa, yoga y flamenco en Sevilla',
+    category: 'Rediseño web con WordPress y Elementor',
+    seo: {
+      title: 'Romina Zambrano: rediseño web en Sevilla | Proyecto',
+      description:
+        'Caso de estudio de Romina Zambrano: rediseño de su web de danza creativa, yoga y flamenco en Sevilla con WordPress y Elementor, con su opinión real.',
+    },
+    summary: 'Rediseño de la web de una bailarina y profesora de danza creativa, yoga y flamenco en Sevilla.',
+    facts: [
+      { label: 'Tipo', value: 'Rediseño web (WordPress + Elementor)' },
+      { label: 'Sector', value: 'Danza, yoga y flamenco' },
+      { label: 'Web', value: 'rominazambrano.com' },
+    ],
+    blocks: [
+      { h2: 'El proyecto' },
+      {
+        p: 'Romina Zambrano es bailarina y da clases de danza creativa, yoga y flamenco en Sevilla y online. También organiza encuentros y retiros para mujeres con su sello Mujer AlBaile y crea sus propias piezas de danza.',
+      },
+      {
+        p: 'Romina ya tenía una web. El trabajo consistió en remodelarla para presentar sus clases, sus encuentros y sus creaciones.',
+      },
+      { h2: 'Qué incluye la web' },
+      {
+        ul: [
+          '**Web en WordPress y Elementor**, con una portada que presenta sus propuestas y lleva a las clases y sesiones.',
+          '**Página de clases** con sus propuestas presenciales y online.',
+          '**Página propia para Mujer AlBaile**, con sus encuentros, retiros y experiencias.',
+          '**Página para su creación escénica** «La Voz En Mí» y una página sobre su trayectoria.',
+          '**Contacto directo por WhatsApp**, con un botón siempre a mano en la cabecera.',
+        ],
+      },
+      { h2: 'Enfoque de diseño' },
+      {
+        p: 'La fotografía es la protagonista: la portada se abre con una imagen a toda pantalla de Romina bailando. La acompañan tonos crema y ciruela, una tipografía con aire editorial y su nombre con trazo manuscrito.',
+      },
+      { h2: 'Lo que dice Romina' },
+      {
+        note: '«Rafael hizo un excelente trabajo remodelando mi antiguo sitio web. Desde el principio entendió exactamente lo que necesitaba y estuvo presente y disponible en cada detalle del proceso, siempre con mucha paciencia y compromiso. Lo recomiendo muchísimo, especialmente por su gran capacidad para comprender la necesidad del cliente y transformarla en un resultado estético y profesional. Muchísimas gracias Rafael» Romina Zambrano (reseña en Google).',
+      },
+      {
+        p: '¿Tu web también necesita una renovación? Mira el servicio de [páginas web en Sevilla](/paginas-web-empresas-sevilla/) o pide una [revisión gratuita](/revision-gratis-web-sevilla/).',
+      },
+    ],
+  },
+  {
     slug: 'enreo-corbatas',
     lastmod: '2026-11-16',
     path: '/proyectos/enreo-corbatas/',
