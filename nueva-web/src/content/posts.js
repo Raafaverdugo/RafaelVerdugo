@@ -161,7 +161,7 @@ export const posts = [
     path: '/blog/como-anunciarse-en-google-maps/',
     title: 'Cómo anunciarse en Google Maps: gratis y con Google Ads',
     seo: {
-      title: 'Cómo anunciarse en Google Maps: gratis y con Google Ads',
+      title: 'Publicidad en Google Maps: cómo anunciarse gratis o pagando',
       description: 'Cómo anunciar tu negocio en Google Maps: la opción gratuita con tu ficha de Google y los anuncios de pago con Google Ads, qué tipos hay y cómo empezar.',
     },
     excerpt:
@@ -179,7 +179,7 @@ export const posts = [
       {
         p: 'Explico el proceso completo en [cómo aparecer en Google Maps](/blog/como-aparecer-en-google-maps/). En resumen: crea la ficha, verifícala, rellena servicios, horarios y fotos reales, y consigue reseñas de clientes.',
       },
-      { h2: 'Opción 2: anuncios de pago con Google Ads' },
+      { h2: 'Opción 2: publicidad de pago en Google Maps con Google Ads' },
       {
         p: 'Si quieres salir **destacado** por encima de las fichas gratuitas, tienes que anunciarte con **Google Ads**. No existe una plataforma separada «de Google Maps»: los anuncios de Maps se gestionan desde Google Ads, vinculando tu ficha de empresa a la cuenta.',
       },
@@ -1257,8 +1257,8 @@ export const posts = [
     path: '/blog/como-aparecer-en-google-maps/',
     title: 'Cómo aparecer en Google Maps con tu negocio: guía paso a paso',
     seo: {
-      title: 'Cómo aparecer en Google Maps con tu negocio gratis',
-      description: 'Cómo salir en Google Maps con tu negocio paso a paso: ficha de Google Business gratis, verificación, reseñas y cómo anunciarte si quieres pagar.',
+      title: 'Cómo aparecer en Google Maps como empresa, paso a paso',
+      description: 'Cómo aparecer en Google Maps con tu empresa gratis: crea y verifica tu ficha de Google, complétala, consigue reseñas y evita los errores más comunes.',
     },
     excerpt:
       'Cómo crear, verificar y completar tu ficha de Google Business para que tu negocio salga en Google Maps y en las búsquedas de tu zona.',

@@ -270,15 +270,15 @@ export const services = [
     // Auditoría y plan mensual son alternativas, no se suman
     priceJoin: 'o',
     path: '/seo-sevilla/',
-    lastmod: '2026-11-23',
+    lastmod: '2026-11-30',
     navLabel: 'Posicionamiento web',
     serviceType: 'Posicionamiento web y SEO local',
     seo: {
-      title: 'Posicionamiento web en Sevilla | Consultor SEO freelance',
+      title: 'Consultor SEO en Sevilla | Posicionamiento en Google',
       description:
-        'Posicionamiento web y en Google en Sevilla: auditoría SEO desde 99 €, SEO local con Google Business y plan mensual desde 149 €/mes. Consultor freelance.',
+        'Consultor SEO freelance en Sevilla: posicionamiento web y SEO local. Auditoría SEO desde 99 € o plan desde 149 €/mes. Pide presupuesto sin compromiso.',
     },
-    eyebrow: 'Posicionamiento web en Sevilla',
+    eyebrow: 'Consultor SEO en Sevilla',
     h1: 'Posicionamiento web en Sevilla para que Google te muestre a quien te está buscando.',
     intro:
       'Muchas webs no aparecen en Google por problemas técnicos que nadie ha revisado: páginas que no se indexan, títulos repetidos, contenido que solo existe tras ejecutar JavaScript o una velocidad que espanta a las visitas. Reviso tu web a fondo, te explico qué falla en lenguaje claro y lo arreglo.',
@@ -315,7 +315,7 @@ export const services = [
           '**Implementación**: no te dejo un PDF; los cambios los aplico yo o junto a quien mantenga tu web.',
         ],
       },
-      { h2: 'Precios: auditoría SEO y plan mensual' },
+      { h2: 'Presupuesto de posicionamiento web en Sevilla: auditoría y plan mensual' },
       {
         ul: [
           '**Auditoría SEO básica: desde 99 €.** Reviso tu web en Search Console (indexación, errores y búsquedas por las que ya apareces), los títulos y descripciones, la velocidad en móvil, los datos estructurados y tu ficha de Google Business. Te entrego un informe corto con las mejoras ordenadas por impacto y te lo explico en una videollamada de 30 minutos.',
@@ -324,6 +324,9 @@ export const services = [
       },
       {
         note: 'Precios de partida, en euros. La auditoría básica no incluye aplicar los cambios: puedes hacerlo tú, encargármelo aparte o pasar al plan mensual.',
+      },
+      {
+        p: 'Para darte un presupuesto cerrado necesito la dirección de tu web, a qué te dedicas y en qué zona trabajas. Si aún no sabes qué necesitas, empieza por la [revisión gratuita de tu web y tu ficha de Google](/revision-gratis-web-sevilla/). Y si vendes productos por internet, el SEO empieza por cómo está montada la tienda: lo explico en [tiendas online en Sevilla](/tiendas-online-sevilla/).',
       },
       { h2: 'Un ejemplo: mi propia web' },
       {

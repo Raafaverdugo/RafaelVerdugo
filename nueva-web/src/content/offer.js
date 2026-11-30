@@ -2,7 +2,7 @@
 // "Oferta" de la ficha de Google Business (título, condiciones y fecha).
 export const offer = {
   path: '/revision-gratis-web-sevilla/',
-  lastmod: '2026-11-28',
+  lastmod: '2026-11-30',
   validFrom: '2026-11-28',
   validThrough: '2027-01-31',
   validUntilLabel: '31 de enero de 2027',
@@ -48,7 +48,7 @@ export const offer = {
       ],
     },
     {
-      p: 'Si después quieres un análisis completo con todas las mejoras, la [auditoría SEO](/seo-sevilla/) parte de 99 €. Y si necesitas una web nueva, las [webs para empresas](/paginas-web-empresas-sevilla/) parten de 249 €.',
+      p: 'Si después quieres un análisis completo con todas las mejoras, la [auditoría SEO](/seo-sevilla/) parte de 99 €. Y si necesitas una web nueva, las [webs para empresas](/paginas-web-empresas-sevilla/) parten de 249 € y las [tiendas online](/tiendas-online-sevilla/), de 299 €.',
     },
   ],
 }
