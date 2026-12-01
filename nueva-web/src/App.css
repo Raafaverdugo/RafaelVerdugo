@@ -458,7 +458,7 @@
 }
 
 .quotes-section {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
 .quote-card {
@@ -1066,5 +1066,12 @@
 
   .carousel-media img {
     transform: none !important;
+  }
+}
+
+/* Tres opiniones: en tablet van en una columna para que no quede una suelta */
+@media (max-width: 1080px) {
+  .quotes-section {
+    grid-template-columns: 1fr;
   }
 }

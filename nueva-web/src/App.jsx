@@ -39,10 +39,10 @@ const translations = {
       h2: 'Diseño web en Sevilla que se ve bien y además consigue clientes.',
       p: 'La idea es combinar diseño, estructura y rendimiento para que el resultado tenga presencia y también sirva para captar oportunidades reales.',
       cards: [
-        { href: '/paginas-web-empresas-sevilla/', title: 'Web corporativa con presencia seria', description: 'Diseño y desarrollo de webs rápidas, elegantes y preparadas para transmitir confianza desde la primera visita.' },
-        { href: '/landing-pages/', title: 'Landing pages que convierten', description: 'Páginas enfocadas en captar contactos, vender un servicio o validar una oferta sin ruido innecesario.' },
-        { href: '/tiendas-online-sevilla/', title: 'Tiendas online y funnels', description: 'E-commerce y páginas de venta con una estructura clara, rendimiento sólido y foco en la conversión.' },
-        { href: '/seo-sevilla/', title: 'Mejoras SEO y rendimiento', description: 'Optimización de estructura, metadatos, velocidad, imágenes e indexación para que Google entienda mejor tu proyecto.' },
+        { href: '/paginas-web-empresas-sevilla/', title: 'Web corporativa con presencia seria', price: 'Desde 249 €', description: 'Diseño y desarrollo de webs rápidas, elegantes y preparadas para transmitir confianza desde la primera visita.' },
+        { href: '/landing-pages/', title: 'Landing pages que convierten', price: 'Desde 199 €', description: 'Páginas enfocadas en captar contactos, vender un servicio o validar una oferta sin ruido innecesario.' },
+        { href: '/tiendas-online-sevilla/', title: 'Tiendas online y funnels', price: 'Desde 299 €', description: 'E-commerce y páginas de venta con una estructura clara, rendimiento sólido y foco en la conversión.' },
+        { href: '/seo-sevilla/', title: 'Mejoras SEO y rendimiento', price: 'Auditoría SEO desde 99 €', description: 'Optimización de estructura, metadatos, velocidad, imágenes e indexación para que Google entienda mejor tu proyecto.' },
       ],
     },
     portfolio: {
@@ -91,10 +91,25 @@ const translations = {
       p: 'No busco hacer una web genérica. Busco que cuando alguien entre, note que detrás hay una marca cuidada, una estructura pensada y una persona que sabe lo que hace.',
       stackLabel: 'Tecnologías y enfoque',
     },
+    // Opiniones reales de la ficha de Google (frases completas, sin reescribir)
+    reviews: { eyebrow: 'Opiniones', h2: 'Lo que dicen mis clientes.' },
     quotes: [
-      { quote: 'Trabajar conmigo significa tener a alguien pendiente de que la web no solo se vea bien, sino que funcione para el negocio.', author: 'Enfoque de trabajo' },
-      { quote: 'Me gusta entregar una web cuidada, rápida y fácil de mantener, sin depender de soluciones enrevesadas para tareas simples.', author: 'Forma de construir' },
+      { id: 'romina', quote: '«Desde el principio entendió exactamente lo que necesitaba y estuvo presente y disponible en cada detalle del proceso, siempre con mucha paciencia y compromiso.»', author: 'Romina Zambrano · Reseña en Google' },
+      { id: 'angel', quote: '«Nos hizo nuestra web en tiempo y forma y siempre dispuesto a hacer los cambios necesarios en la web y con muy buena actitud y predisposición siempre.»', author: 'Ángel, de Enreo Corbatas · Reseña en Google' },
+      { id: 'lucia', quote: '«Hace unas semanas contacté a Rafael para digitalizar mi negocio y me ayudó con una página web, muy contenta con su trabajo, muy amable, lo recomiendo.»', author: 'Lucía · Reseña en Google' },
     ],
+    faq: {
+      eyebrow: 'Preguntas frecuentes',
+      h2: 'Antes de contratar a un diseñador web en Sevilla.',
+      more: 'Ver precios de una página web en Sevilla',
+      items: [
+        { q: '¿Cuánto cuesta el diseño de una página web?', a: 'Mis webs corporativas parten de 249 €, las landing pages de 199 € y las tiendas online de 299 €. Antes de empezar te paso una propuesta cerrada con lo que incluye, el plazo y el precio. El mantenimiento va aparte.' },
+        { q: '¿Cuánto se tarda en tener la web lista?', a: 'Una web corporativa de entre 4 y 6 páginas suele tardar dos o tres semanas desde que tenemos los contenidos. Si el proyecto es más grande, te doy el plazo en la propuesta.' },
+        { q: '¿Con quién trato durante el proyecto?', a: 'Siempre conmigo. Soy diseñador web freelance en Sevilla y me encargo del diseño y la programación, sin intermediarios.' },
+        { q: '¿Trabajas solo con negocios de Sevilla?', a: 'No. Estoy en Sevilla, pero trabajo con negocios de toda España y podemos vernos por videollamada.' },
+        { q: '¿El diseño web incluye SEO?', a: 'Incluye la base técnica para que Google pueda leer e indexar la web. Las posiciones dependen también de la competencia y del contenido; para trabajarlas a fondo hay un servicio de SEO aparte.' },
+      ],
+    },
     contact: {
       eyebrow: 'Contacto',
       ctaForm: 'Ir al formulario de contacto',
@@ -135,10 +150,10 @@ const translations = {
       h2: "An attractive website isn't enough if it's not built with purpose.",
       p: 'The goal is to combine design, structure and performance so the result has a strong presence and also works to capture real opportunities.',
       cards: [
-        { href: '/paginas-web-empresas-sevilla/', title: 'Corporate website with a serious presence', description: 'Design and development of fast, elegant websites built to convey trust from the very first visit.' },
-        { href: '/landing-pages/', title: 'Landing pages that convert', description: 'Pages focused on capturing leads, selling a service or validating an offer without unnecessary noise.' },
-        { href: '/tiendas-online-sevilla/', title: 'Online stores and funnels', description: 'E-commerce and sales pages with a clear structure, solid performance and a focus on conversion.' },
-        { href: '/seo-sevilla/', title: 'SEO and performance improvements', description: 'Optimization of structure, metadata, speed, images and indexing so Google understands your project better.' },
+        { href: '/paginas-web-empresas-sevilla/', title: 'Corporate website with a serious presence', price: 'From €249', description: 'Design and development of fast, elegant websites built to convey trust from the very first visit.' },
+        { href: '/landing-pages/', title: 'Landing pages that convert', price: 'From €199', description: 'Pages focused on capturing leads, selling a service or validating an offer without unnecessary noise.' },
+        { href: '/tiendas-online-sevilla/', title: 'Online stores and funnels', price: 'From €299', description: 'E-commerce and sales pages with a clear structure, solid performance and a focus on conversion.' },
+        { href: '/seo-sevilla/', title: 'SEO and performance improvements', price: 'SEO audit from €99', description: 'Optimization of structure, metadata, speed, images and indexing so Google understands your project better.' },
       ],
     },
     portfolio: {
@@ -187,10 +202,24 @@ const translations = {
       p: "I'm not looking to build a generic website. I want people who visit to notice there's a carefully crafted brand, a well-thought-out structure, and someone who knows what they're doing.",
       stackLabel: 'Technologies and approach',
     },
+    reviews: { eyebrow: 'Reviews', h2: 'What my clients say.' },
     quotes: [
-      { quote: 'Working with me means having someone making sure the website not only looks good, but actually works for the business.', author: 'Work approach' },
-      { quote: 'I like delivering a polished, fast and easy-to-maintain website, without relying on convoluted solutions for simple tasks.', author: 'How I build' },
+      { id: 'romina', quote: '“From the beginning he understood exactly what I needed and was present and available for every detail of the process, always with great patience and commitment.”', author: 'Romina Zambrano · Google review (translated)' },
+      { id: 'angel', quote: '“He built our website on time and as agreed, always willing to make the necessary changes to the site, and always with a very good attitude and willingness.”', author: 'Ángel, Enreo Corbatas · Google review (translated)' },
+      { id: 'lucia', quote: '“A few weeks ago I contacted Rafael to digitalise my business and he helped me with a website. Very happy with his work, very kind, I recommend him.”', author: 'Lucía · Google review (translated)' },
     ],
+    faq: {
+      eyebrow: 'FAQ',
+      h2: 'Before hiring a web designer in Seville.',
+      more: 'See website prices in Seville (in Spanish)',
+      items: [
+        { q: 'How much does website design cost?', a: 'Corporate websites start at €249, landing pages at €199 and online stores at €299. Before we start, I send you a fixed proposal with what is included, the timeline and the price. Maintenance is separate.' },
+        { q: 'How long does a website take?', a: 'A corporate website with 4 to 6 pages usually takes two or three weeks once we have the content. For larger projects, the proposal includes the timeline.' },
+        { q: 'Who will I deal with during the project?', a: 'Always me. I am a freelance web designer in Seville and I handle both design and development, with no intermediaries.' },
+        { q: 'Do you only work with businesses in Seville?', a: 'No. I am based in Seville, but I work with businesses across Spain and we can meet by video call.' },
+        { q: 'Does web design include SEO?', a: 'It includes the technical foundation Google needs to read and index the site. Rankings also depend on competition and content; in-depth SEO is a separate service.' },
+      ],
+    },
     contact: {
       eyebrow: 'Contact',
       ctaForm: 'Go to the contact form',
@@ -227,7 +256,9 @@ function App() {
   const processGridRef     = useStaggerReveal(110)
   const aboutCopyRef     = useScrollReveal()
   const stackPanelRef    = useScrollReveal()
+  const quotesTitleRef   = useScrollReveal()
   const quotesRef        = useStaggerReveal(150)
+  const faqTitleRef      = useScrollReveal()
   const contactTitleRef  = useScrollReveal()
   const contactLayoutRef = useScrollReveal()
 
@@ -328,8 +359,8 @@ function App() {
             </div>
 
             <div ref={metricsGridRef} className="metric-grid stagger-children">
-              {t.metrics.map((item) => (
-                <article className="metric-card" key={item.value}>
+              {t.metrics.map((item, i) => (
+                <article className="metric-card" key={i}>
                   <h3>{item.value}</h3>
                   <p>{item.label}</p>
                 </article>
@@ -370,9 +401,10 @@ function App() {
 
           <div ref={servicesGridRef} className="service-grid stagger-children">
             {t.services.cards.map((service) => (
-              <article className="service-card" key={service.title}>
+              <article className="service-card" key={service.href}>
                 <h3>{service.title}</h3>
                 <p>{service.description}</p>
+                <p className="service-card-price">{service.price}</p>
                 <a className="card-link" href={service.href}>
                   {t.services.saberMas} →
                 </a>
@@ -482,14 +514,40 @@ function App() {
           </div>
         </section>
 
-        {/* ── Citas ── */}
-        <section ref={quotesRef} className="section quotes-section stagger-children">
-          {t.quotes.map((item) => (
-            <blockquote className="quote-card" key={item.author}>
-              <p>{item.quote}</p>
-              <footer>{item.author}</footer>
-            </blockquote>
+        {/* ── Opiniones ── */}
+        <section className="section" id="opiniones">
+          <div ref={quotesTitleRef} className="section-heading reveal">
+            <p className="eyebrow">{t.reviews.eyebrow}</p>
+            <h2>{t.reviews.h2}</h2>
+          </div>
+
+          <div ref={quotesRef} className="quotes-section stagger-children">
+            {t.quotes.map((item) => (
+              <blockquote className="quote-card" key={item.id}>
+                <p>{item.quote}</p>
+                <footer>{item.author}</footer>
+              </blockquote>
+            ))}
+          </div>
+        </section>
+
+        {/* ── Preguntas frecuentes ── */}
+        <section className="section" id="preguntas">
+          <div ref={faqTitleRef} className="section-heading reveal">
+            <p className="eyebrow">{t.faq.eyebrow}</p>
+            <h2>{t.faq.h2}</h2>
+          </div>
+
+          {t.faq.items.map((item) => (
+            <details className="faq" key={item.q}>
+              <summary>{item.q}</summary>
+              <p>{item.a}</p>
+            </details>
           ))}
+
+          <p className="section-more">
+            <a href="/blog/cuanto-cuesta-una-pagina-web-en-sevilla/">{t.faq.more} →</a>
+          </p>
         </section>
 
         {/* ── Contacto ── */}
