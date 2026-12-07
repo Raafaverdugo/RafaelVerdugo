@@ -3,6 +3,143 @@
 
 export const posts = [
   {
+    slug: 'zona-de-servicio-google-business',
+    path: '/blog/zona-de-servicio-google-business/',
+    title: 'Google Business sin local: cómo configurar la zona de servicio (y el error que cometí)',
+    seo: {
+      title: 'Zona de servicio en Google Business: cómo configurarla',
+      description: 'Cómo configurar la zona de servicio de tu ficha de Google si trabajas sin local: qué zonas añadir, qué evitar y el error que cometí con la mía.',
+    },
+    excerpt:
+      'Si trabajas sin local abierto al público, tu ficha de Google funciona con una zona de servicio. Te cuento cómo definirla y qué me pasó con la mía.',
+    datePublished: '2026-12-07',
+    readingMinutes: 5,
+    blocks: [
+      {
+        p: 'Si trabajas desde casa, vas a casa del cliente o trabajas en remoto, tu ficha de Google Business no muestra una dirección: muestra una **zona de servicio**. Es un ajuste que se rellena en un minuto y que casi nadie vuelve a mirar. Yo tampoco lo hice hasta que, revisando mi ficha, encontré un error en la mía.',
+      },
+      { h2: 'Qué es la zona de servicio' },
+      {
+        p: 'Google distingue entre negocios con un local al que van los clientes y negocios de servicios, que atienden en casa del cliente o a distancia. Los segundos deben ocultar su dirección y, en su lugar, indicar en qué zonas trabajan. Esa lista es la que ven tus clientes en la ficha. Si tienes local y además te desplazas, puedes mostrar las dos cosas.',
+      },
+      {
+        note: 'Si los clientes no pueden ir a tu dirección, no la muestres. Google no permite oficinas «virtuales» ni direcciones donde no se atiende al público.',
+      },
+      { h2: 'El error que cometí' },
+      {
+        p: 'Cuando creé mi ficha, añadí mi ciudad y varios barrios y municipios cercanos. Y, como trabajo en remoto con clientes de toda España, añadí también **«España»**. Parecía lógico, pero no describía dónde atiendo de verdad, que es Sevilla y alrededores.',
+      },
+      {
+        p: 'Al revisar mi ficha en Google Maps vi otra cosa curiosa: el punto interno que Google le asignaba no estaba en Sevilla, sino en mitad del océano. Lo comparé con otros negocios y algunos tenían ese mismo punto y aun así salían en las búsquedas, así que **no puedo afirmar que fuera eso lo que me frenaba**. Lo que sí sé es que la zona no era precisa, y eso es justo lo que Google pide.',
+      },
+      {
+        p: 'Quité «España», dejé solo Sevilla y las zonas cercanas en las que de verdad trabajo, y Google aprobó el cambio en menos de un día. Que trabajo con clientes de otras ciudades lo sigo explicando en la descripción de la ficha.',
+      },
+      {
+        cta: {
+          title: '¿Quieres que revise tu ficha de Google?',
+          text: 'Te digo si la zona de servicio, la categoría y el resto de datos están bien configurados.',
+        },
+      },
+      { h2: 'Cómo configurarla bien' },
+      {
+        ol: [
+          'Entra en tu ficha y abre **Editar perfil → Ubicación → Zona de servicio**.',
+          'Añade **las ciudades, barrios o códigos postales** en los que atiendes de verdad. Google no permite definirla como una distancia alrededor de tu dirección.',
+          '**Quita las zonas que no correspondan**, como un país entero, una comunidad autónoma completa o ciudades a las que no irías.',
+          'Si trabajas en remoto con clientes de cualquier sitio, dilo en la **descripción** de la ficha y en tu web, no en la zona de servicio.',
+          'Guarda y comprueba que el cambio queda aprobado. Google puede tardar desde unos minutos hasta varios días en revisarlo.',
+        ],
+      },
+      { h2: 'Qué puedes esperar' },
+      {
+        p: 'La zona de servicio indica a tus clientes dónde trabajas, pero **no garantiza que aparezcas en todas esas zonas**. Para las búsquedas locales Google tiene en cuenta la relevancia, la distancia a quien busca y lo conocido que es tu negocio. Una zona bien puesta es un paso más, junto a una ficha completa y [reseñas de clientes reales](/blog/como-conseguir-resenas-en-google/).',
+      },
+      {
+        p: 'Tienes el resto de pasos para crear y completar la ficha en [cómo aparecer en Google Maps](/blog/como-aparecer-en-google-maps/). Si prefieres que lo revise yo, pide la [revisión gratuita de tu web y tu ficha de Google](/revision-gratis-web-sevilla/) o mira el servicio de [posicionamiento web en Sevilla](/seo-sevilla/).',
+      },
+      { h2: 'Fuentes oficiales' },
+      {
+        ul: [
+          '[Ayuda de Google Business Profile: gestionar zonas de servicio](https://support.google.com/business/answer/9157481?hl=es)',
+          '[Ayuda de Google Business Profile: directrices para mostrar tu empresa](https://support.google.com/business/answer/3038177?hl=es)',
+          '[Ayuda de Google Business Profile: consejos para mejorar el posicionamiento local](https://support.google.com/business/answer/7091?hl=es)',
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'pagina-web-para-clinicas-en-sevilla',
+    path: '/blog/pagina-web-para-clinicas-en-sevilla/',
+    title: 'Página web para clínicas y centros de salud en Sevilla: citas online, datos y Google Maps',
+    seo: {
+      title: 'Página web para clínicas en Sevilla: qué debe tener',
+      description: 'Qué debe tener la web de una clínica o centro de salud en Sevilla: cita online, cuidado con los datos de los pacientes, profesionales y Google Maps.',
+    },
+    excerpt:
+      'Cita online, cuidado con los datos de salud, información clara de cada tratamiento y una ficha de Google bien configurada: lo que necesita la web de una clínica.',
+    datePublished: '2026-12-07',
+    readingMinutes: 6,
+    blocks: [
+      {
+        p: 'Quien busca un fisioterapeuta, un dentista o un psicólogo en Sevilla suele tener prisa y alguna duda concreta: si tratan su problema, cuándo hay hueco y dónde está la consulta. Pero la web de una clínica tiene algo que no tienen otras: **maneja información de salud**, y eso obliga a cuidar más algunos detalles. Esto es lo que no puede faltar.',
+      },
+      { h2: '1. Pedir cita sin dar vueltas' },
+      {
+        p: 'El botón de **pedir cita** debe verse en todas las páginas, sobre todo en el móvil. Según tu forma de trabajar, puede llevar a un teléfono, a WhatsApp o a un sistema de citas online en el que el paciente elige día y hora. Si recibes muchas citas, un sistema así te ahorra llamadas y reduce los olvidos con recordatorios automáticos. Explico qué mirar antes de elegir uno en [cómo elegir un software de gestión de citas](/blog/como-elegir-software-gestion-citas/).',
+      },
+      { h2: '2. Cuidado con los datos de los pacientes' },
+      {
+        p: 'Los datos de salud son una **categoría especial de datos** según el Reglamento General de Protección de Datos, y su tratamiento tiene más exigencias que el de un simple email. Desde el punto de vista de la web, hay cosas sencillas que ayudan:',
+      },
+      {
+        ul: [
+          '**Pide solo lo necesario** para dar la cita: nombre, forma de contacto y, como mucho, el motivo general. El historial y los detalles clínicos no deberían ir en un formulario web.',
+          'Que toda la web vaya por **HTTPS** y que los formularios lleguen a un sitio seguro, no a una cuenta de correo compartida por varias personas.',
+          'Ten una **política de privacidad** que explique para qué usas los datos y cómo ejercer los derechos.',
+          'Si usas un sistema de citas o un chat externo, comprueba **dónde guarda los datos** y qué garantías ofrece.',
+        ],
+      },
+      {
+        note: 'Esto no es asesoramiento legal. Las obligaciones concretas dependen de tu actividad: consúltalas con un especialista en protección de datos. Si además eres un centro sanitario, revisa si hay normas sobre la publicidad sanitaria que te afecten.',
+      },
+      {
+        cta: {
+          title: '¿Tienes una clínica o una consulta en Sevilla?',
+          text: 'Te ayudo a tener una web clara, con cita online y preparada para aparecer en Google Maps.',
+        },
+      },
+      { h2: '3. Cada tratamiento, explicado' },
+      {
+        p: 'Una página por cada servicio importante, explicada en lenguaje sencillo: para quién es, cómo es la primera sesión, cuánto suele durar y, si puedes, el precio o un «desde». Ayuda al paciente a decidir y a Google a entender qué ofreces. Evita prometer resultados y las fotos de «antes y después» sin el permiso expreso de cada paciente.',
+      },
+      { h2: '4. Quién te va a atender' },
+      {
+        p: 'En salud, la confianza lo es todo. Presenta a cada profesional con su **titulación, su número de colegiado si corresponde y su experiencia**, con una foto real. Las fotos de bancos de imágenes con batas impecables se notan y restan credibilidad.',
+      },
+      { h2: '5. Dirección, horario y Google Maps' },
+      {
+        p: 'Muchos pacientes te van a encontrar en el mapa. Usa en tu web **el mismo nombre, dirección y teléfono** que en tu ficha de Google, indica cómo llegar y dónde aparcar, y mantén el horario al día, también en festivos. Te lo explico paso a paso en [cómo aparecer en Google Maps](/blog/como-aparecer-en-google-maps/), y si trabajas a domicilio, en [cómo configurar la zona de servicio](/blog/zona-de-servicio-google-business/).',
+      },
+      { h2: '6. Rápida y legible para todos' },
+      {
+        p: 'Muchos pacientes son personas mayores o entran con prisa desde el móvil. Usa textos con buen tamaño y contraste, botones grandes y una web que cargue rápido. Esos detalles también facilitan que más personas puedan usar la web.',
+      },
+      { h2: '¿Cuánto cuesta la web de una clínica?' },
+      {
+        p: 'Mis [webs para empresas en Sevilla](/paginas-web-empresas-sevilla/) parten de **249 €**. Si necesitas cita online, puedes conectar la web con un sistema de reservas: yo desarrollo [AppointDate](/AppointDate/), un software de gestión de citas con portal de reservas. Tienes todos mis precios en [cuánto cuesta una página web en Sevilla](/blog/cuanto-cuesta-una-pagina-web-en-sevilla/).',
+      },
+      { h2: 'Fuentes oficiales' },
+      {
+        ul: [
+          '[Agencia Española de Protección de Datos](https://www.aepd.es/)',
+          '[BOE: Ley Orgánica 3/2018 de Protección de Datos Personales](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673)',
+          '[Ayuda de Google Business Profile: consejos para mejorar el posicionamiento local](https://support.google.com/business/answer/7091?hl=es)',
+        ],
+      },
+    ],
+  },
+  {
     slug: 'rediseno-web-sin-perder-posiciones',
     path: '/blog/rediseno-web-sin-perder-posiciones/',
     title: 'Rediseño web: cuándo renovar tu página y cómo no perder posiciones en Google',
@@ -649,7 +786,7 @@ export const posts = [
     title: 'Cómo aparecer en Google con tu negocio: guía paso a paso',
     seo: {
       title: 'Cómo aparecer en Google con tu negocio, paso a paso',
-      description: 'Cómo aparecer en Google con tu negocio: ficha en Google Maps, web que Google pueda leer, reseñas y contenido útil. Pasos gratis y cuánto se tarda.',
+      description: '¿Cómo sales en Google con tu negocio? Las 3 formas de aparecer (resultados, mapa y anuncios), los pasos gratis para empezar y cuánto se tarda.',
     },
     excerpt:
       'Las tres formas de salir en Google (resultados normales, mapa y anuncios) y los pasos para que tu negocio aparezca cuando te buscan.',
@@ -1449,7 +1586,7 @@ export const posts = [
       {
         ul: [
           '**Con local abierto al público** (una tienda, una clínica, un restaurante): tu dirección aparece en el mapa y la gente puede ir.',
-          '**De servicios** (vas tú al cliente o trabajas en remoto, como un fontanero, un fotógrafo o un diseñador web): defines una **zona de servicio** y tu dirección no se muestra.',
+          '**De servicios** (vas tú al cliente o trabajas en remoto, como un fontanero, un fotógrafo o un diseñador web): defines una **zona de servicio** y tu dirección no se muestra. Te explico cómo configurarla en [zona de servicio en Google Business](/blog/zona-de-servicio-google-business/).',
         ],
       },
       {

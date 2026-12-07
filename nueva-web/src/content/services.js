@@ -372,7 +372,7 @@ export const services = [
       },
     ],
     relatedProjects: ['ies-margarita-salas'],
-    relatedPosts: ['que-hace-un-consultor-seo', 'cuanto-cuesta-el-seo', 'cuanto-tarda-el-seo-en-dar-resultados', 'como-aparecer-en-google-maps'],
+    relatedPosts: ['zona-de-servicio-google-business', 'que-hace-un-consultor-seo', 'cuanto-cuesta-el-seo', 'cuanto-tarda-el-seo-en-dar-resultados', 'como-aparecer-en-google-maps'],
   },
   {
     slug: 'software-a-medida',
@@ -452,7 +452,7 @@ export const services = [
       },
     ],
     relatedProjects: ['the-shelter', 'licencia-de-armas-facil'],
-    relatedPosts: ['software-a-medida-o-estandar', 'cuanto-cuesta-una-pagina-web-en-sevilla', 'cuanto-cuesta-mantener-una-pagina-web'],
+    relatedPosts: ['pagina-web-para-clinicas-en-sevilla', 'software-a-medida-o-estandar', 'cuanto-cuesta-una-pagina-web-en-sevilla', 'cuanto-cuesta-mantener-una-pagina-web'],
   },
 ]
 
