@@ -41,7 +41,7 @@ const translations = {
       cards: [
         { href: '/paginas-web-empresas-sevilla/', title: 'Web corporativa con presencia seria', price: 'Desde 249 €', description: 'Diseño y desarrollo de webs rápidas, elegantes y preparadas para transmitir confianza desde la primera visita.' },
         { href: '/landing-pages/', title: 'Landing pages que convierten', price: 'Desde 199 €', description: 'Páginas enfocadas en captar contactos, vender un servicio o validar una oferta sin ruido innecesario.' },
-        { href: '/tiendas-online-sevilla/', title: 'Tiendas online y funnels', price: 'Desde 299 €', description: 'E-commerce y páginas de venta con una estructura clara, rendimiento sólido y foco en la conversión.' },
+        { href: '/diseno-tiendas-online-sevilla/', title: 'Tiendas online y funnels', price: 'Desde 299 €', description: 'E-commerce y páginas de venta con una estructura clara, rendimiento sólido y foco en la conversión.' },
         { href: '/seo-sevilla/', title: 'Mejoras SEO y rendimiento', price: 'Auditoría SEO desde 99 €', description: 'Optimización de estructura, metadatos, velocidad, imágenes e indexación para que Google entienda mejor tu proyecto.' },
       ],
     },
@@ -152,7 +152,7 @@ const translations = {
       cards: [
         { href: '/paginas-web-empresas-sevilla/', title: 'Corporate website with a serious presence', price: 'From €249', description: 'Design and development of fast, elegant websites built to convey trust from the very first visit.' },
         { href: '/landing-pages/', title: 'Landing pages that convert', price: 'From €199', description: 'Pages focused on capturing leads, selling a service or validating an offer without unnecessary noise.' },
-        { href: '/tiendas-online-sevilla/', title: 'Online stores and funnels', price: 'From €299', description: 'E-commerce and sales pages with a clear structure, solid performance and a focus on conversion.' },
+        { href: '/diseno-tiendas-online-sevilla/', title: 'Online stores and funnels', price: 'From €299', description: 'E-commerce and sales pages with a clear structure, solid performance and a focus on conversion.' },
         { href: '/seo-sevilla/', title: 'SEO and performance improvements', price: 'SEO audit from €99', description: 'Optimization of structure, metadata, speed, images and indexing so Google understands your project better.' },
       ],
     },

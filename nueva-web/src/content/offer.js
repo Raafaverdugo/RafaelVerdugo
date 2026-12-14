@@ -48,7 +48,7 @@ export const offer = {
       ],
     },
     {
-      p: 'Si después quieres un análisis completo con todas las mejoras, la [auditoría SEO](/seo-sevilla/) parte de 99 €. Y si necesitas una web nueva, las [webs para empresas](/paginas-web-empresas-sevilla/) parten de 249 € y las [tiendas online](/tiendas-online-sevilla/), de 299 €.',
+      p: 'Si después quieres un análisis completo con todas las mejoras, la [auditoría SEO](/seo-sevilla/) parte de 99 €. Y si necesitas una web nueva, las [webs para empresas](/paginas-web-empresas-sevilla/) parten de 249 € y las [tiendas online](/diseno-tiendas-online-sevilla/), de 299 €.',
     },
   ],
 }

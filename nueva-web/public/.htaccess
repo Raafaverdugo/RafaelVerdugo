@@ -31,6 +31,8 @@ ErrorDocument 404 /404.html
   # ── Páginas renombradas ─────────────────────────────────────────────────────
   # La home persigue "diseño web Sevilla"; esta página pasa a "páginas web para empresas"
   RewriteRule ^diseno-web-sevilla/?$ /paginas-web-empresas-sevilla/ [L,R=301]
+  # Google nunca llegó a rastrear la dirección anterior (14 dic 2026)
+  RewriteRule ^tiendas-online-sevilla/?$ /diseno-tiendas-online-sevilla/ [L,R=301]
 
   # ── AppointDate: una sola URL pública ───────────────────────────────────────
   # appointdate.html es la versión pre-renderizada que sirve /AppointDate/

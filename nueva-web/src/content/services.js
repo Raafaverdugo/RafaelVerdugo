@@ -46,7 +46,7 @@ export const services = [
         p: 'Trabajo sobre todo con negocios y profesionales de Sevilla y alrededores que necesitan una web seria para captar clientes: clínicas, centros de formación, despachos, comercios, restaurantes, asociaciones o profesionales independientes. También con proyectos de cualquier punto de España, porque todo el proceso se puede hacer en remoto.',
       },
       {
-        p: 'Si lo que necesitas es una sola página para una campaña o un lanzamiento, quizá te encaje mejor una [landing page](/landing-pages/). Y si vas a vender productos online, mira el servicio de [tiendas online](/tiendas-online-sevilla/).',
+        p: 'Si lo que necesitas es una sola página para una campaña o un lanzamiento, quizá te encaje mejor una [landing page](/landing-pages/). Y si vas a vender productos online, mira el servicio de [tiendas online](/diseno-tiendas-online-sevilla/).',
       },
       { h2: 'Cómo trabajo' },
       {
@@ -85,12 +85,12 @@ export const services = [
     relatedPosts: ['rediseno-web-sin-perder-posiciones', 'pagina-web-academia-baile-yoga-sevilla', 'disenador-web-freelance-o-agencia-en-sevilla', 'pagina-web-para-restaurantes-en-sevilla', 'cuanto-cuesta-una-pagina-web-en-sevilla', 'que-preguntar-antes-de-contratar-un-disenador-web'],
   },
   {
-    slug: 'tiendas-online-sevilla',
-    lastmod: '2026-11-18',
+    slug: 'diseno-tiendas-online-sevilla',
+    lastmod: '2026-12-14',
     priceFrom: 299,
     price: 'Tienda online desde 299 €',
     maintenanceFrom: 69,
-    path: '/tiendas-online-sevilla/',
+    path: '/diseno-tiendas-online-sevilla/',
     navLabel: 'Tiendas online',
     serviceType: 'Desarrollo de tiendas online',
     seo: {
@@ -195,7 +195,7 @@ export const services = [
       },
     ],
     relatedProjects: ['enreo-corbatas', 'licencia-de-armas-facil', 'the-shelter'],
-    relatedPosts: ['como-crear-una-tienda-online', 'cuanto-cuesta-una-pagina-web-en-sevilla', 'landing-page-o-web-corporativa'],
+    relatedPosts: ['vender-online-comercio-pequeno-sevilla', 'como-crear-una-tienda-online', 'cuanto-cuesta-una-pagina-web-en-sevilla', 'landing-page-o-web-corporativa'],
   },
   {
     slug: 'landing-pages',
@@ -330,7 +330,7 @@ export const services = [
         note: 'Precios de partida, en euros. La auditoría básica no incluye aplicar los cambios: puedes hacerlo tú, encargármelo aparte o pasar al plan mensual.',
       },
       {
-        p: 'Para darte un presupuesto cerrado necesito la dirección de tu web, a qué te dedicas y en qué zona trabajas. Si aún no sabes qué necesitas, empieza por la [revisión gratuita de tu web y tu ficha de Google](/revision-gratis-web-sevilla/). Y si vendes productos por internet, el SEO empieza por cómo está montada la tienda: lo explico en [tiendas online en Sevilla](/tiendas-online-sevilla/).',
+        p: 'Para darte un presupuesto cerrado necesito la dirección de tu web, a qué te dedicas y en qué zona trabajas. Si aún no sabes qué necesitas, empieza por la [revisión gratuita de tu web y tu ficha de Google](/revision-gratis-web-sevilla/). Y si vendes productos por internet, el SEO empieza por cómo está montada la tienda: lo explico en [tiendas online en Sevilla](/diseno-tiendas-online-sevilla/).',
       },
       { h2: 'Un ejemplo: mi propia web' },
       {

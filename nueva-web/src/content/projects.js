@@ -100,7 +100,7 @@ export const projects = [
         note: '«Rafa ha sido muy profesional. Nos hizo nuestra web en tiempo y forma y siempre dispuesto a hacer los cambios necesarios en la web y con muy buena actitud y predisposición siempre. Aparte te explica cómo gestionar tu mismo los cambios y resuelve dudas cuando han hecho falta. 100% recomendable sin duda.» Ángel, de Enreo Corbatas (reseña en Google).',
       },
       {
-        p: '¿Quieres vender tus productos por internet? Mira el servicio de [diseño de tiendas online en Sevilla](/tiendas-online-sevilla/).',
+        p: '¿Quieres vender tus productos por internet? Mira el servicio de [diseño de tiendas online en Sevilla](/diseno-tiendas-online-sevilla/).',
       },
     ],
   },
@@ -197,7 +197,7 @@ export const projects = [
         p: 'La plataforma ha ayudado a muchos alumnos a prepararse y sacarse la licencia de armas: la propia web indica más de 2.000 alumnos aprobados. Todo el proceso, desde el examen de prueba hasta el pago y el estudio, funciona sin intervención manual.',
       },
       {
-        p: '¿Quieres algo parecido para tu negocio? Mira el servicio de [tiendas online y páginas de venta](/tiendas-online-sevilla/).',
+        p: '¿Quieres algo parecido para tu negocio? Mira el servicio de [tiendas online y páginas de venta](/diseno-tiendas-online-sevilla/).',
       },
     ],
   },

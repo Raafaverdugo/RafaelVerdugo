@@ -3,6 +3,88 @@
 
 export const posts = [
   {
+    slug: 'vender-online-comercio-pequeno-sevilla',
+    path: '/blog/vender-online-comercio-pequeno-sevilla/',
+    title: 'Vender online desde Sevilla: qué necesita un comercio pequeño antes de abrir su tienda',
+    seo: {
+      title: 'Vender online desde un comercio pequeño en Sevilla',
+      description: 'Qué preparar antes de abrir la tienda online de tu comercio en Sevilla: productos, fotos, envíos, pagos, devoluciones y quién la lleva cada día.',
+    },
+    excerpt:
+      'Antes de elegir plataforma hay que decidir qué vendes, cómo lo envías y quién se ocupa cada día. Lo que conviene tener claro, con un ejemplo real.',
+    datePublished: '2026-12-14',
+    readingMinutes: 6,
+    blocks: [
+      {
+        p: 'Cuando un comercio pequeño piensa en vender por internet, suele empezar por la pregunta equivocada: qué plataforma usar. Eso importa, pero llega después. Lo que decide si la tienda funciona en el día a día es más sencillo: **qué vendes, cómo lo envías y quién se encarga**. Esto es lo que yo dejaría claro antes de empezar.',
+      },
+      { h2: '1. Empieza con pocos productos' },
+      {
+        p: 'No hace falta subir todo lo que tienes en la tienda. Cada producto necesita fotos, texto, precio y stock al día, y eso lleva tiempo. Empieza con los que **mejor se venden, se envían sin problemas y te dejan margen** después de pagar el embalaje y el transporte. Ya añadirás más cuando tengas la rutina cogida.',
+      },
+      { h2: '2. Fotos y textos propios' },
+      {
+        p: 'En tu local, el cliente toca el producto y te pregunta. En internet solo tiene la ficha. Haz fotos con buena luz, enseña los detalles y la escala, y responde en el texto a lo que te preguntan siempre en el mostrador: **medidas, materiales, cuidados y para quién es**. Si copias la descripción del fabricante, tendrás el mismo texto que muchas otras tiendas.',
+      },
+      { h2: '3. Calcula los envíos antes de poner precios' },
+      {
+        ul: [
+          '**Pesa y mide** tus productos ya embalados, porque el transporte depende de eso.',
+          '**Decide hasta dónde envías**: solo Sevilla, la península o también Baleares, Canarias, Ceuta y Melilla, que tienen otros costes y trámites.',
+          '**Ofrece recogida en tienda** si tienes local. Te ahorra envíos y trae al cliente a tu puerta.',
+          '**Enseña los gastos de envío pronto**, no al final de la compra.',
+        ],
+      },
+      { h2: '4. Stock: que no vendas lo que ya no tienes' },
+      {
+        p: 'Si vendes lo mismo en el local y en la web, necesitas una forma de que las unidades coincidan. Con pocos productos puede bastar con reservar unas unidades para la web y actualizarlas cada día. Si tienes muchas referencias o ya usas un programa de caja, pregunta **antes de hacer la tienda** si se pueden conectar.',
+      },
+      {
+        cta: {
+          title: '¿Quieres vender online desde tu comercio?',
+          text: 'Cuéntame qué vendes y cómo trabajas, y te digo qué tienda te encaja y qué preparar primero.',
+        },
+      },
+      { h2: '5. Pagos y devoluciones' },
+      {
+        p: 'La tarjeta es lo mínimo, y según tu público puede interesarte añadir Bizum o PayPal. Mira la comisión de cada uno y tenla en cuenta en el precio. Prepara también cómo gestionarás las devoluciones: en las ventas a distancia el consumidor tiene, por norma general, **14 días naturales para desistir de la compra**, con excepciones como los productos hechos a medida.',
+      },
+      {
+        note: 'Esto es un resumen, no asesoramiento legal ni fiscal. Antes de empezar a vender, consulta con un profesional las condiciones de venta, los impuestos y lo que necesite tu actividad.',
+      },
+      { h2: '6. Decide quién la lleva cada día' },
+      {
+        p: 'Alguien tiene que mirar los pedidos, prepararlos, contestar dudas y actualizar productos. Pon nombre a esa persona y un rato fijo al día. Y pide que te enseñen a **cambiar precios, fotos y existencias tú mismo**: si para cada cambio dependes de otro, la tienda se queda vieja enseguida.',
+      },
+      { h2: 'Un ejemplo real: Enreo Corbatas' },
+      {
+        p: 'Enreo Corbatas vende corbatas de seda de diseño propio hechas a mano, y algunas salen en unidades limitadas. Hice su tienda con WordPress y WooCommerce: cada diseño tiene su ficha y su precio a la vista, y la portada enseña lo que los distingue. También les enseñé a **subir productos y hacer cambios ellos mismos**. Puedes verla, con su opinión, en el [caso de Enreo Corbatas](/proyectos/enreo-corbatas/).',
+      },
+      { h2: 'Y ahora sí: qué plataforma elegir' },
+      {
+        p: 'Con todo lo anterior claro, elegir es mucho más fácil. Comparo las opciones en [Shopify, WooCommerce o tienda a medida](/blog/como-crear-una-tienda-online/). Mis [tiendas online en Sevilla](/diseno-tiendas-online-sevilla/) parten de **299 €**, y el precio final depende del catálogo, los pagos y las conexiones que necesites.',
+      },
+      { h2: 'Lista rápida antes de abrir' },
+      {
+        ol: [
+          'Productos elegidos, con fotos, textos y precio.',
+          'Tarifas de envío calculadas con el paquete ya preparado.',
+          'Formas de pago activadas y probadas con un pedido real.',
+          'Condiciones de venta, devoluciones, privacidad y cookies publicadas.',
+          'Una persona encargada de los pedidos y del stock.',
+          'Una compra de prueba completa hecha desde el móvil.',
+        ],
+      },
+      { h2: 'Fuentes oficiales' },
+      {
+        ul: [
+          '[BOE: Ley General para la Defensa de los Consumidores y Usuarios](https://www.boe.es/buscar/act.php?id=BOE-A-2007-20555)',
+          '[Google Search Central: prácticas recomendadas para sitios de comercio electrónico](https://developers.google.com/search/docs/specialty/ecommerce?hl=es)',
+        ],
+      },
+    ],
+  },
+  {
     slug: 'zona-de-servicio-google-business',
     path: '/blog/zona-de-servicio-google-business/',
     title: 'Google Business sin local: cómo configurar la zona de servicio (y el error que cometí)',
@@ -472,12 +554,13 @@ export const posts = [
     title: 'Cómo anunciarse en Google Maps: gratis y con Google Ads',
     seo: {
       title: 'Publicidad en Google Maps: cómo anunciarse gratis o pagando',
-      description: 'Cómo anunciar tu negocio en Google Maps: la opción gratuita con tu ficha de Google y los anuncios de pago con Google Ads, qué tipos hay y cómo empezar.',
+      description: 'Cómo anunciar tu negocio en Google Maps: gratis con tu ficha o pagando con Google Ads. Tipos de anuncio, pasos para crearlo y cómo calcular el presupuesto.',
     },
     excerpt:
-      'Las dos formas de anunciar tu negocio en Google Maps, la gratuita y la de pago, qué tipos de anuncio existen y por cuál te conviene empezar.',
+      'Las dos formas de anunciar tu negocio en Google Maps, la gratuita y la de pago, cómo crear el anuncio paso a paso y cómo calcular el presupuesto.',
     datePublished: '2026-11-16',
-    readingMinutes: 6,
+    dateModified: '2026-12-14',
+    readingMinutes: 8,
     blocks: [
       {
         p: 'Cuando alguien busca un negocio en Google Maps, ve dos tipos de resultados: las **fichas gratuitas** de los negocios y, a veces, **anuncios** marcados como «Patrocinado». Puedes estar en los dos. Te explico cómo funciona cada uno y por dónde empezar si tienes un negocio local.',
@@ -520,9 +603,40 @@ export const posts = [
           text: 'Reviso tu ficha y te digo si te conviene anunciarte o si primero hay que mejorarla.',
         },
       },
+      { h2: 'Cómo crear un anuncio en Google Maps paso a paso' },
+      {
+        p: 'Los nombres de los menús de Google Ads cambian de vez en cuando, pero el proceso es este:',
+      },
+      {
+        ol: [
+          '**Repasa tu ficha**: categoría, horario, teléfono, fotos y reseñas. Es lo que verá quien toque tu anuncio.',
+          '**Vincula la ficha con Google Ads** y activa los recursos de ubicación. Sin ellos no puedes usar los formatos de anuncio de Maps.',
+          '**Crea la campaña.** Para un negocio que empieza, una de **búsqueda** es la más fácil de controlar, porque eliges por qué búsquedas quieres aparecer. Si tienes tienda física, existe también Máximo rendimiento con objetivos en tiendas.',
+          '**Limita la zona** a los sitios de los que de verdad te llegan clientes. Pagar clics de personas que están a dos horas no tiene sentido.',
+          '**Elige búsquedas con intención de compra**, como «taller de coches en Triana», y excluye las que no te interesan, como «curso», «empleo» o «gratis».',
+          '**Pon un presupuesto diario** pequeño para empezar y revisa la cuenta cada pocos días.',
+          '**Mide lo que importa**: llamadas, formularios y solicitudes de cómo llegar, no solo los clics.',
+        ],
+      },
+      {
+        note: 'Aunque sigas todos los pasos, Google decide en cada búsqueda si tu anuncio sale en Maps, en el buscador o en ningún sitio. No se puede reservar un puesto en el mapa.',
+      },
       { h2: 'Cuánto cuesta anunciarse en Google Maps' },
       {
         p: 'No hay una tarifa fija. Tú decides un **presupuesto diario** y Google cobra **por clic o por visualización**, según el tipo de campaña. El precio de cada clic depende de tu sector y de cuánta competencia haya en tu zona: no cuesta lo mismo anunciar un cerrajero urgente que una tienda de barrio. Lo bueno es que puedes empezar con poco y subir si funciona.',
+      },
+      {
+        ul: [
+          '**En campañas de búsqueda** pagas, por lo general, cuando alguien interactúa con el anuncio: pide cómo llegar, llama o entra en tu web. Mirar tus fotos no se cobra.',
+          '**En Máximo rendimiento con objetivos en tiendas**, los marcadores con tu logotipo se suelen cobrar por impresiones, es decir, por verse en el mapa.',
+        ],
+      },
+      { h3: 'Cómo calcular tu presupuesto' },
+      {
+        p: 'Para pasar del gasto diario al mensual, Google multiplica por 30,4, la media de días de un mes. Así, **5 € al día son unos 152 € al mes**. Es una media: unos días puede gastar más y otros menos.',
+      },
+      {
+        p: 'Después haz la cuenta al revés. Imagina que cada clic te cuesta 1 € y que una de cada veinte personas te contacta: cada contacto te saldría por unos 20 €. **Son números inventados para explicar el cálculo**, no precios reales. Cámbialos por los que veas en tu cuenta y compáralos con lo que ganas con un cliente. Si no salen las cuentas, mejora la ficha o la web antes de subir el presupuesto.',
       },
       { h2: '¿Gratis o de pago? Por dónde empezar' },
       {
@@ -549,6 +663,7 @@ export const posts = [
         ul: [
           '[Ayuda de Google Ads: cómo anunciarse en Google Maps](https://support.google.com/google-ads/answer/16388390?hl=es)',
           '[Ayuda de Google Ads: acerca de los recursos de ubicación](https://support.google.com/google-ads/answer/2404182?hl=es)',
+          '[Ayuda de Google Ads: elegir la puja y el presupuesto](https://support.google.com/google-ads/answer/2375454?hl=es)',
           '[Ayuda de Google Business Profile: consejos para mejorar el posicionamiento local](https://support.google.com/business/answer/7091?hl=es)',
         ],
       },
@@ -596,7 +711,7 @@ export const posts = [
       { h2: 'Cuándo te conviene un freelance' },
       {
         ul: [
-          'Eres un **negocio local, una pyme o un profesional** que necesita una web corporativa, una landing page o una [tienda online](/tiendas-online-sevilla/) de tamaño razonable.',
+          'Eres un **negocio local, una pyme o un profesional** que necesita una web corporativa, una landing page o una [tienda online](/diseno-tiendas-online-sevilla/) de tamaño razonable.',
           'Quieres **hablar siempre con la misma persona** y que las dudas se resuelvan rápido.',
           'Tienes un **presupuesto ajustado** y prefieres que se vaya al trabajo y no a la estructura.',
         ],
@@ -827,7 +942,7 @@ export const posts = [
         ],
       },
       {
-        p: 'En [qué debe tener la web de un negocio local](/blog/que-debe-tener-la-web-de-un-negocio-local/) tienes la lista completa. Y si vendes productos, lo mismo vale para cada categoría y cada producto: necesitan su propia página con un texto propio, algo que cuido en las [tiendas online que hago en Sevilla](/tiendas-online-sevilla/).',
+        p: 'En [qué debe tener la web de un negocio local](/blog/que-debe-tener-la-web-de-un-negocio-local/) tienes la lista completa. Y si vendes productos, lo mismo vale para cada categoría y cada producto: necesitan su propia página con un texto propio, algo que cuido en las [tiendas online que hago en Sevilla](/diseno-tiendas-online-sevilla/).',
       },
       {
         cta: {
@@ -1266,7 +1381,7 @@ export const posts = [
     readingMinutes: 7,
     blocks: [
       {
-        p: 'Vender por internet está al alcance de cualquier negocio, pero entre «tener una tienda online» y «vender con una tienda online» hay mucha distancia. En esta guía te explico los pasos y, sobre todo, cómo elegir la herramienta adecuada para tu caso.',
+        p: 'Vender por internet está al alcance de cualquier negocio, pero entre «tener una tienda online» y «vender con una tienda online» hay mucha distancia. En esta guía te explico los pasos y, sobre todo, cómo elegir la herramienta adecuada para tu caso. Si tienes un comercio y aún no sabes por dónde empezar, lee antes [qué preparar para vender online](/blog/vender-online-comercio-pequeno-sevilla/).',
       },
       { h2: 'Antes de elegir herramienta: 4 preguntas' },
       {
@@ -1338,7 +1453,7 @@ export const posts = [
         ],
       },
       {
-        p: 'Si prefieres que me encargue yo, en [diseño de tiendas online en Sevilla](/tiendas-online-sevilla/) tienes cómo trabajo, y un ejemplo real de venta online en el caso de [Licencia de Armas Fácil](/proyectos/licencia-de-armas-facil/).',
+        p: 'Si prefieres que me encargue yo, en [diseño de tiendas online en Sevilla](/diseno-tiendas-online-sevilla/) tienes cómo trabajo, y un ejemplo real de venta online en el caso de [Licencia de Armas Fácil](/proyectos/licencia-de-armas-facil/).',
       },
     ],
   },
@@ -1507,7 +1622,7 @@ export const posts = [
         ul: [
           '[Landing page](/landing-pages/): desde **40 €/mes**.',
           '[Web corporativa](/paginas-web-empresas-sevilla/): desde **49 €/mes**.',
-          '[Tienda online](/tiendas-online-sevilla/): desde **69 €/mes**.',
+          '[Tienda online](/diseno-tiendas-online-sevilla/): desde **69 €/mes**.',
           '[Software a medida](/software-a-medida/): desde **69 €/mes**.',
         ],
       },
@@ -2032,7 +2147,7 @@ export const posts = [
         ul: [
           '[Landing page](/landing-pages/): desde **199 €**.',
           '[Web corporativa](/paginas-web-empresas-sevilla/): desde **249 €**.',
-          '[Tienda online](/tiendas-online-sevilla/): desde **299 €**.',
+          '[Tienda online](/diseno-tiendas-online-sevilla/): desde **299 €**.',
           '[Software a medida](/software-a-medida/): desde **99 €**. Si buscas un sistema de citas ya hecho, mira [AppointDate](/AppointDate/).',
           '**Automatizaciones** (tareas repetitivas, conexiones entre herramientas, avisos automáticos…): desde **79 €**.',
           '[Auditoría SEO](/seo-sevilla/): desde **99 €**, y plan SEO mensual desde **149 €/mes**.',
