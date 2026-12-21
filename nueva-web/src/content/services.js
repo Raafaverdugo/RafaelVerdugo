@@ -270,7 +270,7 @@ export const services = [
     // Auditoría y plan mensual son alternativas, no se suman
     priceJoin: 'o',
     path: '/seo-sevilla/',
-    lastmod: '2026-11-30',
+    lastmod: '2026-12-21',
     navLabel: 'Posicionamiento web',
     serviceType: 'Posicionamiento web y SEO local',
     seo: {
@@ -335,6 +335,16 @@ export const services = [
       { h2: 'Un ejemplo: mi propia web' },
       {
         p: 'Esta misma web es el mejor ejemplo. Estaba hecha en React y el HTML que recibía Google llegaba vacío; cualquier dirección inventada devolvía la portada en lugar de un error, y la versión con www no redirigía. Lo corregí con pre-renderizado, errores 404 reales, redirecciones 301, imágenes de 2 MB reducidas a menos de 40 KB y datos estructurados completos. Es el mismo trabajo que hago en las webs de mis clientes.',
+      },
+      {
+        p: 'Y el trabajo no acaba al publicar. En las semanas siguientes, revisando Search Console, encontré y corregí otros problemas que también veo a menudo en las webs de mis clientes:',
+      },
+      {
+        ul: [
+          '**Una página que Google no llegaba a leer.** La de tiendas online llevaba dos meses sin que Google la rastreara, aunque no tenía ningún bloqueo. Le cambié la dirección con una redirección 301 y quedó indexada en dos días.',
+          '**Una ficha de Google mal configurada.** La zona de servicio incluía «España» entera en lugar de las zonas en las que de verdad trabajo, y el horario decía «abierto 24 horas». Ahora coinciden con la realidad y con la web.',
+          '**Artículos que suben semana a semana.** Revisando qué búsquedas traían visitas, mejoré los títulos y el contenido de las páginas que estaban cerca de la primera página. Una de ellas ya aparece en primera página para «cómo anunciarse en Google Maps».',
+        ],
       },
       { h2: 'Cómo trabajamos' },
       {
