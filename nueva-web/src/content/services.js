@@ -337,7 +337,7 @@ export const services = [
         p: 'Esta misma web es el mejor ejemplo. Estaba hecha en React y el HTML que recibía Google llegaba vacío; cualquier dirección inventada devolvía la portada en lugar de un error, y la versión con www no redirigía. Lo corregí con pre-renderizado, errores 404 reales, redirecciones 301, imágenes de 2 MB reducidas a menos de 40 KB y datos estructurados completos. Es el mismo trabajo que hago en las webs de mis clientes.',
       },
       {
-        p: 'Y el trabajo no acaba al publicar. En las semanas siguientes, revisando Search Console, encontré y corregí otros problemas que también veo a menudo en las webs de mis clientes:',
+        p: 'Y el trabajo no acaba al publicar. En las semanas siguientes, revisando Search Console, encontré y corregí otros problemas:',
       },
       {
         ul: [
